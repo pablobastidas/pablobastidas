@@ -1,61 +1,62 @@
-<h1 align="center">Hola 👋, Soy <a href="https://github.com/pablobastidas/pablobastidas" target="blank">
-Pablo Bastidas</a></h1>
-<h3 align="center">Un apasionado desarrollador de .NET y con curiosidad por Python y otras tecnologías desde Chile 🇨🇱
-</h3>
-<br>
-
-<p align="left"><img src="https://komarev.com/ghpvc/?username=pablobastidas&label=Profile%20views&color=0e75b6&style=flat" alt="pablobastidas" /></p>
-
-<p align="left"> 
-  <a href="https://instagram.com/bastidaspablo" target="blank">
-    <img src="https://img.shields.io/badge/@bastidaspablo-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram bastidaspablo" />
-  </a> 
-</p>
-
-<a target="_blank" align="center">
-  <img align="right" top="500" height="300" width="400" alt="GIF" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif">
-</a>
-
-- 🔭 Actualmente estoy nuevamente en proyectos independientes en Mobile y Angular
-
-- 🌱 Estoy en perfeccionamiento de Angular y nuevas tecnologías
-
-- 🤝 Disponible para asesorías Freelance.
-
-- 💬 Me puedes preguntar **C# y Python (A veces ejecuto machine learning)**
-
-- 📫 Me puedes contactar en **pablobastidasgarrido@gmail.com**
-<br>
-<br>
-<br>
-
-<!--h1 without bottom border-->
-<h2 align="center">Technologies That I Know👨🏻‍💻</h2>
-<!--tech stack icons-->
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,angular,git,bootstrap,css,js,jquery,laravel,django,dotnet,flask,heroku,html,mysql,nodejs,npm,php,postgres,postman,py,sklearn,symfony,tailwind,ts,visualstudio,vite,vscode&perline=14" />
-  </a>
-</p>
-
-<div align="center">
-	
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=pablobastidas&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false)](https://github.com/kittinan/spotify-github-profile)
-
-</div>
-
-<h3 align="center" > <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30" style="margin-right: 10px;">Me puedes contactar 🤝 </h3>
+<h1 align="center">Pablo Bastidas Garrido</h1>
 
 <p align="center">
-
- <div align="center"  class="icons-social" style="margin-left: 10px;">
-        <a style="margin-left: 10px;"  target="_blank" href="https://www.linkedin.com/in/bastidaspablo/">
-			<img src="https://img.icons8.com/doodle/40/000000/linkedin--v2.png"></a>
-        <a style="margin-left: 10px;" target="_blank" href="https://github.com/pablobastidas">
-		<img src="https://img.icons8.com/doodle/40/000000/github--v2.png" alt="GitHub" /></a>
-        <a style="margin-left: 10px;" target="_blank" href="https://instagram.com/bastidaspablo">
-			<img src="https://img.icons8.com/doodle/40/000000/instagram-new--v2.png"></a>
-	 <a><img src="https://img.icons8.com/doodle/40/000000/file.png" alt="File" /></a>
-      </div>
-
+  <strong>Ingeniero en Informática · Backend .NET y Python · Integraciones ERP/WMS</strong><br>
+  Conecto sistemas, automatizo procesos y desarrollo aplicaciones. Santiago, Chile.
 </p>
+
+<p align="center">
+  <a href="https://pablobastidas-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portafolio-0F766E?style=for-the-badge" alt="Portafolio"></a>
+  <a href="https://www.linkedin.com/in/bastidaspablo/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:pablobastidasgarrido@gmail.com"><img src="https://img.shields.io/badge/Correo-334155?style=for-the-badge" alt="Correo"></a>
+</p>
+
+Tengo más de 6 años de experiencia en logística, retail, salud e industria, con foco en backend, bases de datos e integraciones. Disponible para trabajo a tiempo completo.
+
+## Proyectos
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://kawin-frontend.vercel.app/">Kawin</a></h3>
+      <p>Reúne eventos de distintas fuentes y los muestra en un mapa. Incluye la recolección de datos, la API y la aplicación web.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>Angular</code> <code>PostgreSQL</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://patasmatch.vercel.app/">Patas Match</a></h3>
+      <p>Adopción responsable de mascotas, con búsqueda por cercanía y chat en tiempo real.</p>
+      <p><code>Angular</code> <code>Django</code> <code>PostgreSQL</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://prediccionmundial2026-frontend.vercel.app">Predicción Mundial 2026</a></h3>
+      <p>Pronósticos entre amigos, con ligas privadas y simulador. <a href="https://github.com/pablobastidas/prediccionmundial2026-frontend">Ver código</a></p>
+      <p><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>FastAPI</code></p>
+    </td>
+  </tr>
+</table>
+
+## Qué he construido en empresas
+
+| Área | Trabajo realizado |
+|---|---|
+| **Logística y retail** | Aplicación de despacho tipo WMS con códigos de barras. Pruebas de integración entre WMS, ERP y canales de venta |
+| **Salud** | Módulos del gestor documental de un hospital público y optimización de consultas en Oracle |
+| **ERP y finanzas** | Automatización de documentos tributarios en Softland y de pagos en Duemint |
+| **Industria** | Integración de estaciones meteorológicas y equipos de adquisición de datos por Modbus |
+
+## Tecnologías
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,fastapi,js,ts,angular,postgres,git,gitlab,docker" alt="C#, .NET, Python, FastAPI, JavaScript, TypeScript, Angular, PostgreSQL, Git, GitLab y Docker">
+</p>
+
+También trabajo con **SQL Server**, **Oracle**, **VB.NET**, **Softland ERP** y agentes de IA para desarrollo, como Claude Code.
+
+<details>
+  <summary><strong>Formación y certificaciones</strong></summary>
+  <ul>
+    <li>Ingeniería en Informática, Duoc UC</li>
+    <li>Diplomado en Python Profesional, Pontificia Universidad Católica de Chile</li>
+    <li>Scrum Foundation Professional Certificate, CertiProf</li>
+  </ul>
+</details>
